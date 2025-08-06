@@ -172,7 +172,6 @@
       (ok (map-set user-balances 
         { user: tx-sender, currency: currency }
         { balance: (- current-balance amount) })))))
-
 ;; Create cross-border payment
 (define-public (create-payment 
   (recipient principal) 
