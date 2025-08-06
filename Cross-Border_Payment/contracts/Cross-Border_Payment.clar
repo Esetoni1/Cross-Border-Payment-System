@@ -300,7 +300,6 @@
         (merge payment-data { status: "cancelled" }))
       
       (ok true))))
-
 ;; Cleanup expired payments (anyone can call this)
 (define-public (cleanup-expired-payment (payment-id uint))
   (let
