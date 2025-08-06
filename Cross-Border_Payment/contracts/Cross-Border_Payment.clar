@@ -131,7 +131,6 @@
     (ok (var-set contract-paused (not (var-get contract-paused))))))
 
 ;; User Functions
-
 ;; Deposit funds
 (define-public (deposit (currency (string-ascii 8)) (amount uint))
   (let
