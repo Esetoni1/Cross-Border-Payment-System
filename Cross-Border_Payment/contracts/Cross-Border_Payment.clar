@@ -99,7 +99,6 @@
         { currency: currency }
         (merge currency-data { enabled: false })))
       err-currency-not-supported)))
-
 ;; Update exchange rate (only authorized oracles)
 (define-public (update-exchange-rate (currency (string-ascii 8)) (new-rate uint))
   (begin
