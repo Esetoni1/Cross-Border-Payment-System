@@ -80,7 +80,6 @@
     (var-get global-nonce)))
 
 ;; Admin Functions
-
 ;; Add or update supported currency
 (define-public (add-currency (currency (string-ascii 8)) (exchange-rate uint) (min-amount uint) (max-amount uint))
   (begin
