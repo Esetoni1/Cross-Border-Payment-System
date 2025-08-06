@@ -116,7 +116,6 @@
     (asserts! (is-eq tx-sender contract-owner) err-owner-only)
     (increment-nonce)
     (ok (map-set authorized-oracles oracle true))))
-
 ;; Set fee percentage
 (define-public (set-fee-percentage (new-fee uint))
   (begin
