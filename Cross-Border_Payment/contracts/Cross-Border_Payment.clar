@@ -48,7 +48,6 @@
     completed-nonce: (optional uint),
     reference: (string-ascii 64)
   })
-
 ;; Payment expiry tracking (simplified - payments expire after 1000 operations)
 (define-map payment-expiry
   { payment-id: uint }
