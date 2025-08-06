@@ -152,7 +152,6 @@
       (ok (map-set user-balances 
         { user: tx-sender, currency: currency }
         { balance: (+ current-balance amount) })))))
-
 ;; Withdraw funds
 (define-public (withdraw (currency (string-ascii 8)) (amount uint))
   (let
